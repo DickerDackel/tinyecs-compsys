@@ -1,6 +1,11 @@
 tinyecs-compsys
 ===============
 
+.. warning::
+   This is released under the _"release early, release often"_ model, there is
+   a reason the version numbers are so low.  Things are somewhat solid, but
+   expect breakage.
+
 This is the namespace to contain all other ``tinyecs-compsys-XXXX`` packages.
 
 Synopsis
