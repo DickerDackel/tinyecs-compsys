@@ -31,7 +31,7 @@ def register(star_import: bool = False) -> None:
     for sub in iter_modules(__path__):
         if not sub.ispkg: continue
 
-        print(f'Importing {__name__}.{sub.name}')
+        # print(f'Importing {__name__}.{sub.name}')
         pkg = import_module(f'{__name__}.{sub.name}')
 
         if star_import and hasattr(pkg, '__all__'):
